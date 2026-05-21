@@ -1,0 +1,83 @@
+Registry_Key,Jurisdiction_data_vis1,"Population
+(DOF E-1 2024)_data_vis1","Col E
+Forward Funding ($)_data_vis1","Col F
+Annual Funding ($/yr)_data_vis1","Col K
+HP Total ($)_data_vis1","Col L
+HP Annual ($/yr)_data_vis1",Jurisdiction_data_vis2,"Population
+(DOF E-1 2024)_data_vis2","Col E
+% of Bay Area Fwd Funding_data_vis2","Col F
+% of Bay Area Ann Funding_data_vis2","Col K
+% of Bay Area HP Total_data_vis2","Col L
+% of Bay Area HP Annual_data_vis2",Jurisdiction_data_vis3,"Population
+(DOF E-1 2024)_data_vis3","Col E
+Forward Funding ($)_data_vis3","Col F
+Annual Funding ($/yr)_data_vis3","Col K
+HP Total ($)_data_vis3","Col L
+HP Annual ($/yr)_data_vis3",Jurisdiction_data_vis4,"Population
+(DOF E-1 2024)_data_vis4","Col E
+% of Bay Area Fwd Funding_data_vis4","Col F
+% of Bay Area Ann Funding_data_vis4","Col K
+% of Bay Area HP Total_data_vis4","Col L
+% of Bay Area HP Annual_data_vis4",Jurisdiction_data_vis9,"Active MR
+Incremental ($)_data_vis9","Active IQ
+Incremental ($)_data_vis9","TECH Hyp MR
+Incremental ($)_data_vis9","TECH Hyp IQ
+Incremental ($)_data_vis9","MR Δ
+TECH vs Active_data_vis9","IQ Δ
+TECH vs Active_data_vis9",Jurisdiction_data_vis10a,"Active MR
+Incremental ($)_data_vis10a","Active IQ
+Incremental ($)_data_vis10a","TECH Hyp MR
+Incremental ($)_data_vis10a","TECH Hyp IQ
+Incremental ($)_data_vis10a","MR Δ
+TECH vs Active_data_vis10a","IQ Δ
+TECH vs Active_data_vis10a",Jurisdiction_data_vis10b,"Active MR
+Incremental ($)_data_vis10b","Active IQ_data_vis10b
+Incremental ($)","TECH Hyp MR
+Incremental ($)_data_vis10b","TECH Hyp IQ
+Incremental ($)_data_vis10b","MR Δ
+TECH vs Active_data_vis10b","IQ Δ
+TECH vs Active_data_vis10b",Jurisdiction_data_vis11,"Active MR
+Incremental ($)_data_vis11","Active IQ
+Incremental ($)_data_vis11","TECH Hyp MR
+Incremental ($)_data_vis11","TECH Hyp IQ
+Incremental ($)_data_vis11","MR Δ
+TECH vs Active_data_vis11","IQ Δ
+TECH vs Active_data_vis11",Jurisdiction_data_vis12,"HPWH MR
+Incremental ($)_data_vis12","HPWH IQ
+Incremental ($)_data_vis12","HVAC MR
+vs furnace
+($7,700)_data_vis12","HVAC IQ
+vs furnace
+($7,700)_data_vis12","HVAC MR
+vs furn+AC
+($13,600)_data_vis12","HVAC IQ
+vs furn+AC
+($13,600)_data_vis12",Jurisdiction_data_vis13,"HPWH MR
+Incremental ($)_data_vis13","HPWH IQ
+Incremental ($)_data_vis13","HVAC MR
+vs furnace
+($7,700)_data_vis13","HVAC IQ
+vs furnace
+($7,700)_data_vis13","HVAC MR
+vs furn+AC
+($13,600)_data_vis13","HVAC IQ
+vs furn+AC
+($13,600)_data_vis13",Jurisdiction_Target,Pipeline_Data_Version
+alameda county,Alameda County,1600000.0,28380396.0,17553714.0,13790131.0,4044919.0,Alameda County,1600000.0,0.14,0.143,0.133,0.097,Alameda County,1600000.0,37385754.0,19385589.0,21332964.0,4692281.0,Alameda County,1600000.0,0.153,0.148,0.154,0.106,City of San José (SJCE),1271,271,-1529,-4929,-2800,-5200,City of San José (SJCE),9400,8400,7900,4400,-1500,-4000,City of San José (SJCE),3500,2500,2000,-1500,-1500,-4000,City of San José (SJCE),1800,1800,2000,-1500,200,-3300,City of San José (SJCE),1271,271,9400,8400,3500,2500,City of San José (SJCE),-1529,-4929,7900,4400,2000,-1500,Alameda County,v3.7.0
+mce territory,MCE Territory,1370000.0,33667383.0,24926390.0,12163811.0,4010606.0,MCE Territory,1370000.0,0.166,0.202,0.118,0.096,MCE Territory,1370000.0,41836245.0,26468347.0,18981360.0,4559313.0,MCE Territory,1370000.0,0.171,0.202,0.137,0.103,San Mateo County (PCE),-729,-1729,-3529,-6929,-2800,-5200,San Mateo County (PCE),10400,9400,8900,5400,-1500,-4000,San Mateo County (PCE),4500,3500,3000,-500,-1500,-4000,San Mateo County (PCE),1800,1800,3000,-500,1200,-2300,San Mateo County (PCE),-729,-1729,10400,9400,4500,3500,San Mateo County (PCE),-3529,-6929,8900,5400,3000,-500,MCE Territory,v3.7.0
+city of san josé,City of San José,1013000.0,24987213.0,15358606.0,15832724.0,6130176.0,City of San José,1013000.0,0.123,0.125,0.153,0.147,City of San José,1013000.0,31962978.0,16459439.0,20622107.0,6527622.0,City of San José,1013000.0,0.131,0.126,0.149,0.147,SVCE Territory,771,771,871,-1529,100,-2300,SVCE Territory,9900,9900,6179,3679,-3721,-6221,SVCE Territory,4000,4000,279,-2221,-3721,-6221,SVCE Territory,1800,1800,279,-2221,-1521,-4021,SVCE Territory,771,771,9900,9900,4000,4000,SVCE Territory,871,-1529,6179,3679,279,-2221,City of San José,v3.7.0
+san francisco,San Francisco,843000.0,18014423.0,10993032.0,8043596.0,3133151.0,San Francisco,843000.0,0.089,0.089,0.078,0.075,San Francisco,843000.0,23886088.0,11951657.0,14698826.0,3472852.0,San Francisco,843000.0,0.098,0.091,0.106,0.078,SVCE + Milpitas overlay,421,421,-2379,-4779,-2800,-5200,SVCE + Milpitas overlay,7400,7400,5900,3400,-1500,-4000,SVCE + Milpitas overlay,1500,1500,0,-2500,-1500,-4000,SVCE + Milpitas overlay,1800,1800,0,-2500,-1800,-4300,SVCE + Milpitas overlay,421,421,7400,7400,1500,1500,SVCE + Milpitas overlay,-2379,-4779,5900,3400,0,-2500,San Francisco,v3.7.0
+san mateo county,San Mateo County,742000.0,34969581.0,16221479.0,17835547.0,8397618.0,San Mateo County,742000.0,0.173,0.132,0.172,0.202,San Mateo County,742000.0,38129593.0,16852148.0,20431227.0,8651756.0,San Mateo County,742000.0,0.156,0.129,0.148,0.195,SVCE + Los Altos overlay,271,271,-2529,-4929,-2800,-5200,SVCE + Los Altos overlay,8400,8400,6900,4400,-1500,-4000,SVCE + Los Altos overlay,2500,2500,1000,-1500,-1500,-4000,SVCE + Los Altos overlay,1800,1800,1000,-1500,-800,-3300,SVCE + Los Altos overlay,271,271,8400,8400,2500,2500,SVCE + Los Altos overlay,-2529,-4929,6900,4400,1000,-1500,San Mateo County,v3.7.0
+svce territory,SVCE Territory,700000.0,34646706.0,15963576.0,21586829.0,5994252.0,SVCE Territory,700000.0,0.171,0.13,0.209,0.144,SVCE Territory,700000.0,38615371.0,16466177.0,24248424.0,6214559.0,SVCE Territory,700000.0,0.158,0.126,0.175,0.14,SVCE + Mountain View overlay,-729,-1729,-3529,-6929,-2800,-5200,SVCE + Mountain View overlay,9900,9900,8400,5900,-1500,-4000,SVCE + Mountain View overlay,4000,4000,2500,0,-1500,-4000,SVCE + Mountain View overlay,1800,1800,2500,0,700,-1800,SVCE + Mountain View overlay,-729,-1729,9900,9900,4000,4000,SVCE + Mountain View overlay,-3529,-6929,8400,5900,2500,0,SVCE Territory,v3.7.0
+sonoma county (scp),Sonoma County (SCP),478000.0,13921938.0,10991882.0,8128107.0,5319748.0,Sonoma County (SCP),478000.0,0.069,0.089,0.079,0.128,Sonoma County (SCP),478000.0,16687444.0,11596664.0,10292094.0,5525254.0,Sonoma County (SCP),478000.0,0.068,0.089,0.074,0.124,SVCE + Sunnyvale overlay,771,771,-2029,-4429,-2800,-5200,SVCE + Sunnyvale overlay,8400,6900,6900,2900,-1500,-4000,SVCE + Sunnyvale overlay,2500,1000,1000,-3000,-1500,-4000,SVCE + Sunnyvale overlay,1800,1800,1000,-3000,-800,-4800,SVCE + Sunnyvale overlay,771,771,8400,6900,2500,1000,SVCE + Sunnyvale overlay,-2029,-4429,6900,2900,1000,-3000,Sonoma County (SCP),v3.7.0
+hayward,Hayward,159000.0,3305141.0,2134817.0,1640366.0,474058.0,Hayward,159000.0,0.016,0.017,0.016,0.011,Hayward,159000.0,4236837.0,2347097.0,2277329.0,544756.0,Hayward,159000.0,0.017,0.018,0.016,0.012,San Francisco (CleanPowerSF),3271,3271,471,-1929,-2800,-5200,San Francisco (CleanPowerSF),11900,11900,10400,7900,-1500,-4000,San Francisco (CleanPowerSF),6000,6000,4500,2000,-1500,-4000,San Francisco (CleanPowerSF),1800,1800,4500,2000,2700,200,San Francisco (CleanPowerSF),3271,3271,11900,11900,6000,6000,San Francisco (CleanPowerSF),471,-1929,10400,7900,4500,2000,Hayward,v3.7.0
+city of santa clara,City of Santa Clara,131000.0,6406136.0,5471885.0,1730175.0,1457790.0,City of Santa Clara,131000.0,0.032,0.044,0.017,0.035,City of Santa Clara,131000.0,7254544.0,5597974.0,2308687.0,1505763.0,City of Santa Clara,131000.0,0.03,0.043,0.017,0.034,Sonoma Clean Power (SCP),2571,-2900,-229,-2629,-2800,271,Sonoma Clean Power (SCP),10900,900,9400,6900,-1500,6000,Sonoma Clean Power (SCP),5000,-5000,3500,1000,-1500,6000,Sonoma Clean Power (SCP),1800,1800,3500,1000,1700,-800,Sonoma Clean Power (SCP),2571,-2900,10900,900,5000,-5000,Sonoma Clean Power (SCP),-229,-2629,9400,6900,3500,1000,City of Santa Clara,v3.7.0
+city of alameda,City of Alameda,78000.0,899128.0,502780.0,327451.0,264984.0,City of Alameda,78000.0,0.004,0.004,0.003,0.006,City of Alameda,78000.0,1241237.0,562720.0,621444.0,290361.0,City of Alameda,78000.0,0.005,0.004,0.004,0.007,MCE Territory,3271,3271,471,-1929,-2800,-5200,MCE Territory,11900,11900,10400,7900,-1500,-4000,MCE Territory,6000,6000,4500,2000,-1500,-4000,MCE Territory,1800,1800,4500,2000,2700,200,MCE Territory,3271,3271,11900,11900,6000,6000,MCE Territory,471,-1929,10400,7900,4500,2000,City of Alameda,v3.7.0
+palo alto,Palo Alto,68000.0,3316925.0,3050183.0,2406998.0,2393787.0,Palo Alto,68000.0,0.016,0.025,0.023,0.058,Palo Alto,68000.0,3641488.0,3080533.0,2619174.0,2411299.0,Palo Alto,68000.0,0.015,0.024,0.019,0.054,Electrify Marin (ENDED),4171,4171,871,-1529,-3300,-5700,Electrify Marin (ENDED),11900,11900,11900,11900,0,0,Electrify Marin (ENDED),6000,6000,6000,6000,0,0,Electrify Marin (ENDED),1800,1800,1800,1800,0,0,Electrify Marin (ENDED),4171,4171,11900,11900,6000,6000,Electrify Marin (ENDED),871,-1529,11900,11900,6000,6000,Palo Alto,v3.7.0
+nan,nan,0.0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,0.0,0.0,City of Pinole,1171,1171,871,-1529,-300,-2700,City of Pinole,11900,11900,11900,11900,0,0,City of Pinole,6000,6000,6000,6000,0,0,City of Pinole,1800,1800,1800,1800,0,0,City of Pinole,1171,1171,11900,11900,6000,6000,City of Pinole,871,-1529,11900,11900,6000,6000,nan,v3.7.0
+milpitas,SVCE Territory,700000.0,34646706.0,15963576.0,21586829.0,5994252.0,SVCE Territory,700000.0,0.171,0.13,0.209,0.144,SVCE Territory,700000.0,38615371.0,16466177.0,24248424.0,6214559.0,SVCE Territory,700000.0,0.158,0.126,0.175,0.14,SVCE + Mountain View overlay,-729,-1729,-3529,-6929,-2800,-5200,SVCE + Mountain View overlay,9900,9900,8400,5900,-1500,-4000,SVCE + Mountain View overlay,4000,4000,2500,0,-1500,-4000,SVCE + Mountain View overlay,1800,1800,2500,0,700,-1800,SVCE + Mountain View overlay,-729,-1729,9900,9900,4000,4000,SVCE + Mountain View overlay,-3529,-6929,8400,5900,2500,0,Milpitas,v3.7.0
+los altos,SVCE Territory,700000.0,34646706.0,15963576.0,21586829.0,5994252.0,SVCE Territory,700000.0,0.171,0.13,0.209,0.144,SVCE Territory,700000.0,38615371.0,16466177.0,24248424.0,6214559.0,SVCE Territory,700000.0,0.158,0.126,0.175,0.14,SVCE + Mountain View overlay,-729,-1729,-3529,-6929,-2800,-5200,SVCE + Mountain View overlay,9900,9900,8400,5900,-1500,-4000,SVCE + Mountain View overlay,4000,4000,2500,0,-1500,-4000,SVCE + Mountain View overlay,1800,1800,2500,0,700,-1800,SVCE + Mountain View overlay,-729,-1729,9900,9900,4000,4000,SVCE + Mountain View overlay,-3529,-6929,8400,5900,2500,0,Los Altos,v3.7.0
+mountain view,SVCE Territory,700000.0,34646706.0,15963576.0,21586829.0,5994252.0,SVCE Territory,700000.0,0.171,0.13,0.209,0.144,SVCE Territory,700000.0,38615371.0,16466177.0,24248424.0,6214559.0,SVCE Territory,700000.0,0.158,0.126,0.175,0.14,SVCE + Mountain View overlay,-729,-1729,-3529,-6929,-2800,-5200,SVCE + Mountain View overlay,9900,9900,8400,5900,-1500,-4000,SVCE + Mountain View overlay,4000,4000,2500,0,-1500,-4000,SVCE + Mountain View overlay,1800,1800,2500,0,700,-1800,SVCE + Mountain View overlay,-729,-1729,9900,9900,4000,4000,SVCE + Mountain View overlay,-3529,-6929,8400,5900,2500,0,Mountain View,v3.7.0
+sunnyvale,SVCE Territory,700000.0,34646706.0,15963576.0,21586829.0,5994252.0,SVCE Territory,700000.0,0.171,0.13,0.209,0.144,SVCE Territory,700000.0,38615371.0,16466177.0,24248424.0,6214559.0,SVCE Territory,700000.0,0.158,0.126,0.175,0.14,SVCE + Mountain View overlay,-729,-1729,-3529,-6929,-2800,-5200,SVCE + Mountain View overlay,9900,9900,8400,5900,-1500,-4000,SVCE + Mountain View overlay,4000,4000,2500,0,-1500,-4000,SVCE + Mountain View overlay,1800,1800,2500,0,700,-1800,SVCE + Mountain View overlay,-729,-1729,9900,9900,4000,4000,SVCE + Mountain View overlay,-3529,-6929,8400,5900,2500,0,Sunnyvale,v3.7.0
+piedmont,Alameda County,1600000.0,28380396.0,17553714.0,13790131.0,4044919.0,Alameda County,1600000.0,0.14,0.143,0.133,0.097,Alameda County,1600000.0,37385754.0,19385589.0,21332964.0,4692281.0,Alameda County,1600000.0,0.153,0.148,0.154,0.106,City of San José (SJCE),1271,271,-1529,-4929,-2800,-5200,City of San José (SJCE),9400,8400,7900,4400,-1500,-4000,City of San José (SJCE),3500,2500,2000,-1500,-1500,-4000,City of San José (SJCE),1800,1800,2000,-1500,200,-3300,City of San José (SJCE),1271,271,9400,8400,3500,2500,City of San José (SJCE),-1529,-4929,7900,4400,2000,-1500,Piedmont,v3.7.0
+pinole,MCE Territory,1370000.0,33667383.0,24926390.0,12163811.0,4010606.0,MCE Territory,1370000.0,0.166,0.202,0.118,0.096,MCE Territory,1370000.0,41836245.0,26468347.0,18981360.0,4559313.0,MCE Territory,1370000.0,0.171,0.202,0.137,0.103,San Mateo County (PCE),-729,-1729,-3529,-6929,-2800,-5200,San Mateo County (PCE),10400,9400,8900,5400,-1500,-4000,San Mateo County (PCE),4500,3500,3000,-500,-1500,-4000,San Mateo County (PCE),1800,1800,3000,-500,1200,-2300,San Mateo County (PCE),-729,-1729,10400,9400,4500,3500,San Mateo County (PCE),-3529,-6929,8900,5400,3000,-500,Pinole,v3.7.0

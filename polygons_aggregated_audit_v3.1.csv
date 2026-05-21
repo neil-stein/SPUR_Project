@@ -1,0 +1,32 @@
+Jurisdiction_data_vis1,"Population
+(DOF E-1 2024)_data_vis1","Col E
+Forward Funding ($)_data_vis1","Col F
+Annual Funding ($/yr)_data_vis1","Col K
+HP Total ($)_data_vis1","Col L
+HP Annual ($/yr)_data_vis1",Jurisdiction_data_vis2,"Population
+(DOF E-1 2024)_data_vis2","Col E
+% of Bay Area Fwd Funding_data_vis2","Col F
+% of Bay Area Ann Funding_data_vis2","Col K
+% of Bay Area HP Total_data_vis2","Col L
+% of Bay Area HP Annual_data_vis2",Jurisdiction_data_vis3,"Population
+(DOF E-1 2024)_data_vis3","Col E
+Forward Funding ($)_data_vis3","Col F
+Annual Funding ($/yr)_data_vis3","Col K
+HP Total ($)_data_vis3","Col L
+HP Annual ($/yr)_data_vis3",Jurisdiction_data_vis4,"Population
+(DOF E-1 2024)_data_vis4","Col E
+% of Bay Area Fwd Funding_data_vis4","Col F
+% of Bay Area Ann Funding_data_vis4","Col K
+% of Bay Area HP Total_data_vis4","Col L
+% of Bay Area HP Annual_data_vis4",registry_key,Pipeline_Version_v3.1
+Alameda County,1600000,28380396,17553714,13790131,4044919,Alameda County,1600000,0.14,0.143,0.133,0.097,Alameda County,1600000,37385754,19385589,21332964,4692281,Alameda County,1600000,0.153,0.148,0.154,0.106,alameda county,v3.1
+MCE Territory,1370000,33667383,24926390,12163811,4010606,MCE Territory,1370000,0.166,0.202,0.118,0.096,MCE Territory,1370000,41836245,26468347,18981360,4559313,MCE Territory,1370000,0.171,0.202,0.137,0.103,mce territory,v3.1
+City of San José,1013000,24987213,15358606,15832724,6130176,City of San José,1013000,0.123,0.125,0.153,0.147,City of San José,1013000,31962978,16459439,20622107,6527622,City of San José,1013000,0.131,0.126,0.149,0.147,city of san josé,v3.1
+San Francisco,843000,18014423,10993032,8043596,3133151,San Francisco,843000,0.089,0.089,0.078,0.075,San Francisco,843000,23886088,11951657,14698826,3472852,San Francisco,843000,0.098,0.091,0.106,0.078,san francisco,v3.1
+San Mateo County,742000,34969581,16221479,17835547,8397618,San Mateo County,742000,0.173,0.132,0.172,0.202,San Mateo County,742000,38129593,16852148,20431227,8651756,San Mateo County,742000,0.156,0.129,0.148,0.195,san mateo county,v3.1
+SVCE Territory,700000,34646706,15963576,21586829,5994252,SVCE Territory,700000,0.171,0.13,0.209,0.144,SVCE Territory,700000,38615371,16466177,24248424,6214559,SVCE Territory,700000,0.158,0.126,0.175,0.14,svce territory,v3.1
+Sonoma County (SCP),478000,13921938,10991882,8128107,5319748,Sonoma County (SCP),478000,0.069,0.089,0.079,0.128,Sonoma County (SCP),478000,16687444,11596664,10292094,5525254,Sonoma County (SCP),478000,0.068,0.089,0.074,0.124,sonoma county (scp),v3.1
+Hayward,159000,3305141,2134817,1640366,474058,Hayward,159000,0.016,0.017,0.016,0.011,Hayward,159000,4236837,2347097,2277329,544756,Hayward,159000,0.017,0.018,0.016,0.012,hayward,v3.1
+City of Santa Clara,131000,6406136,5471885,1730175,1457790,City of Santa Clara,131000,0.032,0.044,0.017,0.035,City of Santa Clara,131000,7254544,5597974,2308687,1505763,City of Santa Clara,131000,0.03,0.043,0.017,0.034,city of santa clara,v3.1
+City of Alameda,78000,899128,502780,327451,264984,City of Alameda,78000,0.004,0.004,0.003,0.006,City of Alameda,78000,1241237,562720,621444,290361,City of Alameda,78000,0.005,0.004,0.004,0.007,city of alameda,v3.1
+Palo Alto,68000,3316925,3050183,2406998,2393787,Palo Alto,68000,0.016,0.025,0.023,0.058,Palo Alto,68000,3641488,3080533,2619174,2411299,Palo Alto,68000,0.015,0.024,0.019,0.054,palo alto,v3.1
